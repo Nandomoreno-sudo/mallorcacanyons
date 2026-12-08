@@ -20,6 +20,8 @@ const THRESHOLDS = {
   coanegra: { bajo: 5, optimo: 15, crecida: 50 },
   lofre: { bajo: 5, optimo: 15, crecida: 50 },
   'sa-fosca': { bajo: 5, optimo: 15, crecida: 40 },
+  // Puesta en carga con 70-80 l/m² según la ficha del torrente.
+  'na-mora': { bajo: 30, optimo: 70, crecida: 150 },
 };
 const DEFAULT_THRESHOLDS = { bajo: 5, optimo: 15, crecida: 50 };
 
